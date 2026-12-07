@@ -6,13 +6,13 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\StoreSkillsoftLeadRequest;
 use App\Models\Application;
 use App\Models\Program;
-use App\Services\XenditPaymentService;
+use App\Services\HitpayPaymentService;
 use Illuminate\Http\JsonResponse;
 use Throwable;
 
 class SkillsoftLeadController extends Controller
 {
-    public function store(StoreSkillsoftLeadRequest $request, XenditPaymentService $payments): JsonResponse
+    public function store(StoreSkillsoftLeadRequest $request, HitpayPaymentService $payments): JsonResponse
     {
         $data = $request->validated();
         $program = Program::findByKey($data['program_key'] ?? null);
@@ -51,7 +51,7 @@ class SkillsoftLeadController extends Controller
             } catch (Throwable $exception) {
                 report($exception);
 
-                $application->forceFill(['payment_status' => XenditPaymentService::STATUS_FAILED])->save();
+                $application->forceFill(['payment_status' => HitpayPaymentService::STATUS_FAILED])->save();
 
                 return response()->json([
                     'ok' => false,

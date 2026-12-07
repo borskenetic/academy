@@ -28,10 +28,12 @@ return [
         'key' => env('RESEND_KEY'),
     ],
 
-    'xendit' => [
-        'base_url' => env('XENDIT_BASE_URL', 'https://api.xendit.co'),
-        'secret_key' => env('XENDIT_SECRET_KEY'),
-        'webhook_token' => env('XENDIT_WEBHOOK_TOKEN'),
+    'hitpay' => [
+        // Sandbox: https://api.sandbox.hit-pay.com  |  Live: https://api.hit-pay.com
+        'base_url' => env('HITPAY_BASE_URL', 'https://api.sandbox.hit-pay.com'),
+        'api_key' => env('HITPAY_API_KEY'),
+        // Salt from Developers > Webhook Endpoints (not the API-key salt on the main Developers page).
+        'webhook_salt' => env('HITPAY_WEBHOOK_SALT'),
     ],
 
     'slack' => [

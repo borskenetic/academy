@@ -37,8 +37,8 @@ class Application extends Model
         'payment_amount',
         'payment_currency',
         'payment_reference',
-        'xendit_session_id',
-        'xendit_payment_id',
+        'provider_session_id',
+        'provider_payment_id',
         'payment_url',
         'paid_at',
     ];

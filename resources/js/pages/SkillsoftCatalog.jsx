@@ -40,7 +40,6 @@ function CourseCard({ course }) {
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4">
         <h3 className="font-heading text-lg font-bold leading-snug text-navy line-clamp-2">{course.title}</h3>
-        {course.duration ? <p className="text-sm text-muted">{course.duration}</p> : null}
         <p className="line-clamp-2 text-sm leading-relaxed text-muted">{course.overview}</p>
         <span className="mt-1 inline-flex items-center self-start text-sm font-bold text-teal transition-colors group-hover:text-teal-dark">
           View Course

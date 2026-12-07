@@ -3,6 +3,8 @@
  * Shown in the Available courses catalog under Design & Innovation.
  */
 
+import { withCourseDetails } from './courseDetails'
+
 export const DESIGN_INNOVATION_COURSES = [
   {
     slug: 'foundations-of-digital-marketing-i',
@@ -114,4 +116,4 @@ export const DESIGN_INNOVATION_COURSES = [
     outcomes: [],
     image: '/course-images/business-skills.jpg'
   }
-]
+].map(withCourseDetails)

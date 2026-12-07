@@ -3,6 +3,8 @@
  * Used by /program?p=cse and kept available for /cse-courses.
  */
 
+import { withCourseDetails } from './courseDetails'
+
 const CSE_FEATURED_IMAGES = [
   '/course-images/IMG1.jpg',
   '/course-images/IMG2.jpg',
@@ -156,7 +158,7 @@ export const CSE_CATALOG_COURSES = (() => {
     })
   }
 
-  return [...byTitle.values()]
+  return [...byTitle.values()].map(withCourseDetails)
 })()
 
 /** True when a CSE title is already represented by an existing catalog course. */

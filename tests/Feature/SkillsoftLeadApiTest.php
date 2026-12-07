@@ -16,7 +16,7 @@ class SkillsoftLeadApiTest extends TestCase
     {
         parent::setUp();
 
-        // These tests cover lead storage only. Paid-institution checkout is tested in XenditPaymentTest.
+        // These tests cover lead storage only. Paid-institution checkout is tested in HitpayPaymentTest.
         config(['payments.institutions' => []]);
     }
 

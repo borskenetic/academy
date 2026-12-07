@@ -3,6 +3,8 @@
  * Shown in the Available courses catalog with department filter chips.
  */
 
+import { withCourseDetails } from './courseDetails'
+
 export const DEPARTMENT_COURSES = [
   // Criminology
   {
@@ -221,4 +223,4 @@ export const DEPARTMENT_COURSES = [
     outcomes: [],
     image: '/course-images/business-planning-and-analysis.jpg'
   }
-]
+].map(withCourseDetails)
