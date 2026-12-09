@@ -319,5 +319,6 @@ export function withProgramGroup(course) {
 
 export function courseMatchesGroup(course, group) {
   if (!group || group === 'All') return true
-  return (course?.category || assignProgramGroup(course)) === group
+  // Strict single-category match only — never multi-tag includes().
+  return assignProgramGroup(course) === group
 }

@@ -30,17 +30,20 @@ function CourseCard({ course }) {
       href={detailPath}
       className="group scroll-mt-24 flex h-full w-full flex-col overflow-hidden rounded-2xl border border-line bg-white text-left shadow-[0_12px_30px_rgba(17,24,39,0.04)] transition-all duration-200 hover:-translate-y-1 hover:border-teal hover:shadow-[0_24px_48px_rgba(0,91,92,0.14)]"
     >
-      <div className="relative aspect-video overflow-hidden">
+      <div className="relative aspect-video overflow-hidden bg-soft">
         <img
           src={course.image || '/course-images/IMG1.jpg'}
           alt={`${course.title} course illustration`}
           loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-200 group-hover:scale-[1.03]"
+          className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-200 group-hover:scale-[1.03]"
         />
       </div>
+      {/* Single-category catalog: no category tag pills on cards */}
       <div className="flex flex-1 flex-col gap-2 p-4">
         <h3 className="font-heading text-lg font-bold leading-snug text-navy line-clamp-2">{course.title}</h3>
-        <p className="line-clamp-2 text-sm leading-relaxed text-muted">{course.overview}</p>
+        {course.overview ? (
+          <p className="line-clamp-3 text-sm leading-relaxed text-muted">{course.overview}</p>
+        ) : null}
         <span className="mt-1 inline-flex items-center self-start text-sm font-bold text-teal transition-colors group-hover:text-teal-dark">
           View Course
         </span>
