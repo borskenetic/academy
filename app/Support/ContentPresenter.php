@@ -161,18 +161,9 @@ class ContentPresenter
      */
     public static function categories(): array
     {
-        $present = SkillsoftTrack::query()->distinct()->pluck('category')->all();
-
-        $ordered = array_values(array_filter(
-            self::CATEGORY_ORDER,
-            fn (string $category) => in_array($category, $present, true)
-        ));
-
-        foreach (array_diff($present, $ordered) as $extra) {
-            $ordered[] = $extra;
-        }
-
-        return array_merge(['All'], $ordered);
+        // Fixed Browse-by-Category list — one group per course on the
+        // frontend catalog; do not surface legacy multi/extra DB tags.
+        return array_merge(['All'], self::CATEGORY_ORDER);
     }
 
     /**

@@ -130,8 +130,7 @@ export default function SkillsoftCatalogPage({ cat = 'All' }) {
     let list = CATALOG_COURSES.filter((course) => {
       if (!courseMatchesGroup(course, activeCat)) return false
       if (!q) return true
-      const tags = (course.categories || [course.category]).filter(Boolean).join(' ')
-      const hay = [course.title, course.overview, course.category, tags, ...(course.outcomes || [])].join(' ').toLowerCase()
+      const hay = [course.title, course.overview, course.category, ...(course.outcomes || [])].join(' ').toLowerCase()
       return q.split(/\s+/).every((word) => hay.includes(word))
     })
     if (sort === 'az') list = [...list].sort((a, b) => a.title.localeCompare(b.title))

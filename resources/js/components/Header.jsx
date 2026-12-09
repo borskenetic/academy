@@ -204,8 +204,7 @@ function SkillsoftCoursesDropdown({ activeCategory = '' }) {
 }
 
 function ProgramsDropdown({ current = '' }) {
-  const { categories } = usePage().props
-  const headerCats = (categories || []).filter((c) => c !== 'All')
+  const headerCats = SKILLSOFT_CATEGORIES
   const [open, setOpen] = useState(false)
   const ref = useRef(null)
 

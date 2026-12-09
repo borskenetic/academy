@@ -305,18 +305,19 @@ export function assignProgramGroup(course) {
   return categoryFromTitle(course?.title)
 }
 
-/** Always returns a one-item array so filters never multi-match. */
+/** @deprecated Multi-tag grouping is removed; returns a single category. */
 export function assignProgramGroups(course) {
   return [assignProgramGroup(course)]
 }
 
+/** Attach exactly one category. No multi-tag `categories` list. */
 export function withProgramGroup(course) {
   const category = assignProgramGroup(course)
-  return { ...course, category, categories: [category] }
+  const { categories: _unused, ...rest } = course || {}
+  return { ...rest, category }
 }
 
 export function courseMatchesGroup(course, group) {
   if (!group || group === 'All') return true
-  const category = course?.category || assignProgramGroup(course)
-  return category === group
+  return (course?.category || assignProgramGroup(course)) === group
 }
