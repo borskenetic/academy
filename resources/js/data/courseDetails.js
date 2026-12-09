@@ -131,17 +131,61 @@ const DOCX_COURSE_DETAILS = {
  */
 export const COURSE_DETAILS = { ...DRAFT_COURSE_DETAILS, ...DOCX_COURSE_DETAILS }
 
+const TITLE_ALIASES = {
+  'ai for data analytics and business intelligence': 'ai for data analytics & bi',
+  'ai for data analytics & business intelligence': 'ai for data analytics & bi',
+  'introduction to machine learning': 'machine learning',
+  'introduction to cybersecurity': 'cyber security',
+  'cybersecurity': 'cyber security',
+  'full-stack development': 'full stack development',
+  'nlp and llms': 'nlp & llms',
+  'c programming': 'c programming proficiency'
+}
+
+function normalizeDetailKey(title = '') {
+  return title
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function lookupCourseDetails(title = '') {
+  const key = normalizeDetailKey(title)
+  if (COURSE_DETAILS[key]) return COURSE_DETAILS[key]
+  const aliased = TITLE_ALIASES[key]
+  if (aliased && COURSE_DETAILS[aliased]) return COURSE_DETAILS[aliased]
+
+  // Soft match: ignore punctuation differences (& vs and, hyphens, etc.).
+  const soft = key.replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim()
+  for (const [detailKey, detail] of Object.entries(COURSE_DETAILS)) {
+    const candidate = detailKey.replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim()
+    if (candidate === soft) return detail
+  }
+  return null
+}
+
+function isPlaceholderOverview(overview = '') {
+  const text = String(overview || '').trim()
+  if (!text) return true
+  return /AI Microcredential\.?$/i.test(text)
+}
+
 /**
  * Applies the supplied description and learning outcomes to a course with a
- * matching title. Existing durations are kept; a blank one is filled in.
+ * matching title. Placeholder / blank overviews are always replaced. Existing
+ * durations are kept; a blank one is filled in.
  */
 export function withCourseDetails(course) {
-  const detail = COURSE_DETAILS[course.title.toLowerCase()]
+  const detail = lookupCourseDetails(course.title)
   if (!detail) return course
+
+  const shouldReplaceOverview = isPlaceholderOverview(course.overview)
+  const shouldReplaceOutcomes = !Array.isArray(course.outcomes) || course.outcomes.length === 0
+
   return {
     ...course,
-    duration: course.duration || detail.duration,
-    overview: detail.overview,
-    outcomes: detail.outcomes
+    duration: course.duration || detail.duration || course.duration,
+    overview: shouldReplaceOverview ? detail.overview : course.overview,
+    outcomes: shouldReplaceOutcomes ? detail.outcomes : course.outcomes
   }
 }

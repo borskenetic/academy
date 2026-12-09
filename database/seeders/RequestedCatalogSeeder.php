@@ -111,7 +111,7 @@ class RequestedCatalogSeeder extends Seeder
         return match (true) {
             Str::contains($title, ['AI', 'Machine Learning', 'NLP', 'Deep Learning', 'Generative AI', 'Prompt Engineering']) => 'AI',
             Str::contains($title, ['Cloud', 'DevOps', 'Networking']) => 'DevOps & Cloud',
-            Str::contains($title, ['Business', 'Corporate', 'Customer', 'Selling', 'Marketing', 'Leadership', 'Management', 'Project', 'Ethics', 'Human Resource', 'FinTech']) => 'Business & Leadership',
+            Str::contains($title, ['Business', 'Corporate', 'Customer', 'Selling', 'Marketing', 'Leadership', 'Management', 'Project', 'Ethics', 'Human Resource', 'FinTech']) => 'Business & Finance',
             Str::contains($title, ['Cyber', 'Security', 'Hacking']) => 'Cybersecurity',
             Str::contains($title, ['Data', 'Power BI', ' R']) => 'Data & Analytics',
             default => 'Development',

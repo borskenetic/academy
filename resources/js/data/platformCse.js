@@ -109,7 +109,7 @@ function slugify(title) {
 
 function categoryFromTag(tag = '') {
   const t = tag.toLowerCase()
-  if (t.includes('business') || t.includes('professional')) return 'Business & Leadership'
+  if (t.includes('business') || t.includes('professional')) return 'Business & Finance'
   if (t.includes('innovation')) return 'Design & Innovation'
   if (t.includes('data') || t.includes('analytics') || t.includes('bi') || t.includes('visualization')) return 'Data & Analytics'
   if (t.includes('security')) return 'Cybersecurity'

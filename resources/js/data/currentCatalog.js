@@ -6,7 +6,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "ai-data-analytics-bi",
     "title": "AI for Data Analytics & Business Intelligence",
-    "category": "AI",
+    "category": "Data & Analytics",
     "duration": "30 hours",
     "overview": "Introduces the application of Artificial Intelligence (AI) in Data Analytics and Business Intelligence (BI). Learners explore how AI can collect, prepare, analyze, visualize, and interpret data; generate insights; automate reporting; and support data-driven business decisions. The course combines analytics concepts with Generative AI, predictive analytics, dashboards, and intelligent BI tools.",
     "outcomes": [
@@ -47,7 +47,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "ai-devops",
     "title": "AI for DevOps",
-    "category": "AI",
+    "category": "DevOps & Cloud",
     "duration": "40 hours",
     "overview": "Explores how AI and Generative AI are transforming DevOps through software development, testing, deployment, monitoring, and automation. Learners gain practical knowledge of AI-assisted workflows, intelligent monitoring, predictive analytics, and automated operations.",
     "outcomes": [
@@ -66,7 +66,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "ai-programmers",
     "title": "AI for Programmers",
-    "category": "AI",
+    "category": "Development",
     "duration": "40 hours",
     "overview": "Introduces AI-powered software development and Generative AI coding tools. Learners explore AI-assisted coding, debugging, testing, documentation, optimization, and application development while learning how AI can improve developer productivity.",
     "outcomes": [
@@ -86,7 +86,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "ai-software-engineers",
     "title": "AI for Software Engineers",
-    "category": "AI",
+    "category": "Development",
     "duration": "",
     "overview": "Explores how Artificial Intelligence and Generative AI are transforming software engineering across the software development lifecycle. Learners use AI for requirements analysis, architecture, coding, testing, debugging, optimization, documentation, and maintenance.",
     "outcomes": [
@@ -180,7 +180,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "data-structures-in-c",
     "title": "Data Structures in C",
-    "category": "Data & Analytics",
+    "category": "Development",
     "duration": "40 hours",
     "overview": "Develops foundational knowledge of data structures and algorithms using C. Learners work with arrays, linked lists, stacks, queues, trees, graphs, searching, and sorting.",
     "outcomes": [
@@ -357,7 +357,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "python-for-data-structures",
     "title": "Python for Data Structures",
-    "category": "Data & Analytics",
+    "category": "Development",
     "duration": "50 hours",
     "overview": "Develops practical skills for implementing and using data structures and algorithms in Python, including collections, linked structures, stacks, queues, trees, graphs, searching, sorting, and algorithmic problem-solving.",
     "outcomes": [
@@ -397,7 +397,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "business-skills",
     "title": "Business Skills",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops communication, teamwork, problem-solving, leadership, business decision-making, and professional effectiveness skills.",
     "outcomes": [
@@ -435,7 +435,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "design-thinking",
     "title": "Design Thinking",
-    "category": "Development",
+    "category": "Design & Innovation",
     "duration": "50 hours",
     "overview": "Introduces Design Thinking as a human-centered approach to innovation and problem-solving, covering user research, problem definition, ideation, prototyping, testing, and iteration.",
     "outcomes": [
@@ -454,7 +454,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "fintech",
     "title": "FinTech",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Provides an overview of Financial Technology and its impact on financial services, including digital payments, blockchain, AI, digital banking, lending, wealth management, cybersecurity, and emerging technologies.",
     "outcomes": [
@@ -705,7 +705,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "blockchain-technology",
     "title": "Blockchain Technology",
-    "category": "AI",
+    "category": "Development",
     "duration": "50 hours",
     "overview": "Introduces Blockchain and Distributed Ledger Technology, including decentralized networks, consensus, cryptography, smart contracts, digital assets, and enterprise use cases.",
     "outcomes": [
@@ -911,7 +911,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "business-operations-and-process-improvement",
     "title": "Business Operations and Process Improvement",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops practical skills in business operations, process analysis, continuous improvement, and operational efficiency.",
     "outcomes": [
@@ -930,7 +930,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "corporate-communications",
     "title": "Corporate Communications",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops professional communication skills, including business writing, presentations, stakeholder communication, internal communication, and communication during challenging situations.",
     "outcomes": [
@@ -948,7 +948,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "corporate-marketing",
     "title": "Corporate Marketing",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Introduces corporate and strategic marketing, including market analysis, customer segmentation, positioning, branding, digital channels, campaigns, and marketing performance.",
     "outcomes": [
@@ -967,7 +967,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "customer-success",
     "title": "Customer Success",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops customer success skills focused on onboarding, engagement, retention, value realization, relationship management, and customer experience.",
     "outcomes": [
@@ -986,7 +986,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "selling-skills",
     "title": "Selling Skills",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops consultative selling and business development skills, covering prospecting, customer discovery, value propositions, negotiation, objection handling, and closing.",
     "outcomes": [
@@ -1005,7 +1005,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "product-marketing",
     "title": "Product Marketing",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Introduces product marketing, including market research, customer segmentation, positioning, messaging, go-to-market strategy, launch planning, and product performance.",
     "outcomes": [
@@ -1024,7 +1024,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "business-strategy",
     "title": "Business Strategy",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops strategic thinking and decision-making skills for analyzing markets, evaluating opportunities, building competitive strategies, and driving organizational growth.",
     "outcomes": [
@@ -1043,7 +1043,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "leadership-essentials",
     "title": "Leadership Essentials",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Introduces leadership skills for leading individuals and teams, focusing on communication, decision-making, motivation, influence, accountability, and effectiveness.",
     "outcomes": [
@@ -1062,7 +1062,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "management-essentials",
     "title": "Management Essentials",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Provides foundations in people and business management, covering planning, delegation, performance management, communication, decision-making, and team effectiveness.",
     "outcomes": [
@@ -1081,7 +1081,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "team-management",
     "title": "Team Management",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops skills for building, leading, and managing high-performing teams, with emphasis on collaboration, motivation, communication, performance, and conflict management.",
     "outcomes": [
@@ -1100,7 +1100,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "business-ethics",
     "title": "Business Ethics",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Introduces ethical decision-making and responsible business conduct, covering integrity, governance, compliance, conflicts of interest, sustainability, and corporate responsibility.",
     "outcomes": [
@@ -1119,7 +1119,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "human-resource-management",
     "title": "Human Resource Management",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Provides a practical foundation in HR management, covering workforce planning, recruitment, onboarding, performance management, employee engagement, learning, and retention.",
     "outcomes": [
@@ -1138,7 +1138,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "project-management-fundamentals",
     "title": "Project Management Fundamentals",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Introduces project management principles and practices, including initiation, planning, scheduling, execution, monitoring, risk management, and closure.",
     "outcomes": [
@@ -1157,7 +1157,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "project-management-methods",
     "title": "Project Management Methods",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Explores traditional, Agile, Scrum, and hybrid project management approaches and how to select methods based on project requirements.",
     "outcomes": [
@@ -1195,7 +1195,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "software-process-and-project-management",
     "title": "Software Process & Project Management",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Combines software development processes with project management, covering lifecycle models, estimation, planning, quality, risk, resources, Agile delivery, and project monitoring.",
     "outcomes": [
@@ -1214,7 +1214,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "business-planning-and-analysis",
     "title": "Business Planning & Analysis",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops skills in business planning, market analysis, financial assessment, forecasting, and strategic decision-making for evaluating opportunities and creating business plans.",
     "outcomes": [
@@ -1233,7 +1233,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "leadership-by-mit-sloan",
     "title": "Leadership by MIT Sloan",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops strategic leadership capabilities, emphasizing leadership mindset, organizational influence, decision-making, innovation, change, and value creation.",
     "outcomes": [
@@ -1252,7 +1252,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "leading-your-team-with-mit-sloan",
     "title": "Leading Your Team with MIT Sloan",
-    "category": "Development",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Focuses on leading high-performing teams through team dynamics, motivation, communication, collaboration, feedback, decision-making, and organizational effectiveness.",
     "outcomes": [
@@ -1271,7 +1271,7 @@ export const CORE_COURSES = [
     "type": "core",
     "slug": "customer-service-core-concepts-and-methods",
     "title": "Customer Service: Core Concepts & Methods",
-    "category": "Business & Leadership",
+    "category": "Business & Finance",
     "duration": "50 hours",
     "overview": "Develops customer service skills covering customer needs, communication, service recovery, problem-solving, relationship management, and customer experience.",
     "outcomes": [
